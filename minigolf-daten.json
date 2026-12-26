@@ -113080,10 +113080,12 @@
         {
           "cat": "Getränke",
           "amount": 4,
-          "time": "13:05"
+          "time": "13:05",
+          "paid": true
         }
       ],
-      "updatedAt": 1793275540933
+      "updatedAt": 1798291854449,
+      "done": true
     }
   ],
   "aceStreakSettings": {
