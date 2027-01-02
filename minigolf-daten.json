@@ -112438,13 +112438,6 @@
       "amount": 12
     },
     {
-      "id": "wk0204gt",
-      "date": "2017-05-21",
-      "year": "2017",
-      "name": "Einballturnier",
-      "amount": 12
-    },
-    {
       "id": "430625lz",
       "date": "2026-08-26",
       "year": "2026",
@@ -113396,7 +113389,9 @@
       "bf39yvo6",
       "n0hk5t17"
     ],
-    "accessories": [],
+    "accessories": [
+      "wk0204gt"
+    ],
     "gastro": [
       "99fd1739",
       "mpdz4dsy",
