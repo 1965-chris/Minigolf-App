@@ -112368,6 +112368,16 @@
       "seasonPass": 350,
       "hasSeasonPass": true,
       "seasonPassType": "weekdays"
+    },
+    "2027": {
+      "firstRoundPerDay": 4,
+      "extraRoundPerDay": 2.8,
+      "seasonPass": 350,
+      "hasSeasonPass": true,
+      "seasonPassType": "weekdays",
+      "gratisErst": 20,
+      "altErstAnzahl": 14,
+      "altFolgeAnzahl": 19
     }
   },
   "accessories": [
@@ -112454,6 +112464,13 @@
       "year": "2026",
       "name": "Ball 3D „marry christmas 2010“",
       "amount": 26.9
+    },
+    {
+      "id": "gceyk354",
+      "date": "2026-06-21",
+      "year": "2026",
+      "name": "Einballturnier Birgit",
+      "amount": 20
     }
   ],
   "gastro": [
